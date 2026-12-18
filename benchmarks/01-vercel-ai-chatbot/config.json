@@ -1,0 +1,85 @@
+{
+  "benchmark": "01",
+  "app": "Vercel AI Chatbot",
+  "run_date": "2026-12-16",
+  "template": {
+    "repository": "https://github.com/vercel/chatbot",
+    "commit": "a8989b522fa3672a2ae52f053105e40993b36ca1"
+  },
+  "original_models": [
+    "moonshotai/kimi-k2.5",
+    "openai/gpt-4.1",
+    "anthropic/claude-sonnet-4.6",
+    "meta-llama/llama-3.1-8b-instruct",
+    "google/gemini-3.5-flash"
+  ],
+  "small_model": null,
+  "frontier_fallback_model": null,
+  "recorded_route": "local patch",
+  "metric": "both_replies_include_recorded_celsius",
+  "openrouter": {
+    "pricing_date": "2026-12-16",
+    "source": "Recorded OpenRouter token counts and charges",
+    "usd_per_million_tokens": [
+      {
+        "model": "moonshotai/kimi-k2.5",
+        "provider": "Amazon Bedrock",
+        "input": "0.60",
+        "output": "3.00"
+      },
+      {
+        "model": "openai/gpt-4.1",
+        "provider": "OpenAI",
+        "input": "2.00",
+        "output": "8.00"
+      },
+      {
+        "model": "anthropic/claude-sonnet-4.6",
+        "provider": "Claude Platform on AWS",
+        "input": "3.00",
+        "output": "15.00"
+      },
+      {
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "provider": "Groq",
+        "input": "0.05",
+        "output": "0.08",
+        "cached_input": "0.025"
+      },
+      {
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "provider": "DeepInfra",
+        "input": "0.02",
+        "output": "0.04"
+      },
+      {
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "provider": "Amazon Bedrock",
+        "input": "0.22",
+        "output": "0.22"
+      },
+      {
+        "model": "google/gemini-3.5-flash",
+        "provider": "Google",
+        "input": "1.50",
+        "output": "9.00"
+      }
+    ],
+    "provider_max_price": {
+      "prompt": 4,
+      "completion": 16
+    },
+    "reasoning": {
+      "moonshotai/kimi-k2.5": {
+        "enabled": false
+      },
+      "google/gemini-3.5-flash": {
+        "effort": "minimal"
+      }
+    }
+  },
+  "max_output_tokens": {
+    "title": 96,
+    "chat": 512
+  }
+}

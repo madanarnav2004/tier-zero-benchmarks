@@ -1,0 +1,25 @@
+{"id":"01-01","city":"London","model":"moonshotai/kimi-k2.5","prompt":"What is the current temperature in London?"}
+{"id":"01-02","city":"London","model":"openai/gpt-4.1","prompt":"What is the current temperature in London?"}
+{"id":"01-03","city":"London","model":"anthropic/claude-sonnet-4.6","prompt":"What is the current temperature in London?"}
+{"id":"01-04","city":"London","model":"meta-llama/llama-3.1-8b-instruct","prompt":"What is the current temperature in London?"}
+{"id":"01-05","city":"London","model":"google/gemini-3.5-flash","prompt":"What is the current temperature in London?"}
+{"id":"01-06","city":"Tokyo","model":"moonshotai/kimi-k2.5","prompt":"What is the current temperature in Tokyo?"}
+{"id":"01-07","city":"Tokyo","model":"openai/gpt-4.1","prompt":"What is the current temperature in Tokyo?"}
+{"id":"01-08","city":"Tokyo","model":"anthropic/claude-sonnet-4.6","prompt":"What is the current temperature in Tokyo?"}
+{"id":"01-09","city":"Tokyo","model":"meta-llama/llama-3.1-8b-instruct","prompt":"What is the current temperature in Tokyo?"}
+{"id":"01-10","city":"Tokyo","model":"google/gemini-3.5-flash","prompt":"What is the current temperature in Tokyo?"}
+{"id":"01-11","city":"New York","model":"moonshotai/kimi-k2.5","prompt":"What is the current temperature in New York?"}
+{"id":"01-12","city":"New York","model":"openai/gpt-4.1","prompt":"What is the current temperature in New York?"}
+{"id":"01-13","city":"New York","model":"anthropic/claude-sonnet-4.6","prompt":"What is the current temperature in New York?"}
+{"id":"01-14","city":"New York","model":"meta-llama/llama-3.1-8b-instruct","prompt":"What is the current temperature in New York?"}
+{"id":"01-15","city":"New York","model":"google/gemini-3.5-flash","prompt":"What is the current temperature in New York?"}
+{"id":"01-16","city":"Paris","model":"moonshotai/kimi-k2.5","prompt":"What is the current temperature in Paris?"}
+{"id":"01-17","city":"Paris","model":"openai/gpt-4.1","prompt":"What is the current temperature in Paris?"}
+{"id":"01-18","city":"Paris","model":"anthropic/claude-sonnet-4.6","prompt":"What is the current temperature in Paris?"}
+{"id":"01-19","city":"Paris","model":"meta-llama/llama-3.1-8b-instruct","prompt":"What is the current temperature in Paris?"}
+{"id":"01-20","city":"Paris","model":"google/gemini-3.5-flash","prompt":"What is the current temperature in Paris?"}
+{"id":"01-21","city":"Sydney","model":"moonshotai/kimi-k2.5","prompt":"What is the current temperature in Sydney?"}
+{"id":"01-22","city":"Sydney","model":"openai/gpt-4.1","prompt":"What is the current temperature in Sydney?"}
+{"id":"01-23","city":"Sydney","model":"anthropic/claude-sonnet-4.6","prompt":"What is the current temperature in Sydney?"}
+{"id":"01-24","city":"Sydney","model":"meta-llama/llama-3.1-8b-instruct","prompt":"What is the current temperature in Sydney?"}
+{"id":"01-25","city":"Sydney","model":"google/gemini-3.5-flash","prompt":"What is the current temperature in Sydney?"}

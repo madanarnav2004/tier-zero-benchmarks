@@ -1,0 +1,31 @@
+Copyright 2024 Vercel, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+The files prompts.json and tools.json derive from the public vercel/chatbot
+template at a8989b522fa3672a2ae52f053105e40993b36ca1.
+https://github.com/vercel/chatbot/tree/a8989b522fa3672a2ae52f053105e40993b36ca1
+
+Modifications by Tier Zero: selected the two prompts used in the weather
+benchmark and expressed the tool descriptions and parameters as JSON.
+The full Apache License is in Apache-2.0.txt.
+
+Weather and geocoding data in recorded/weather.json and the corresponding
+city names and temperatures are from Open-Meteo and GeoNames, captured
+16 December 2026 and distributed under Creative Commons Attribution 4.0.
+https://open-meteo.com/
+https://www.geonames.org/
+https://creativecommons.org/licenses/by/4.0/
+
+We grouped the readings by city, added city labels and included Fahrenheit
+conversions in the responses.

@@ -1,0 +1,134 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "createDocument",
+      "description": "Create an artifact. You MUST specify kind: use 'code' for any programming/algorithm request (creates a script), 'text' for essays/writing (creates a document), 'sheet' for spreadsheets/data.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "text",
+              "code",
+              "sheet"
+            ],
+            "description": "REQUIRED. 'code' for programming/algorithms, 'text' for essays/writing, 'sheet' for spreadsheets"
+          },
+          "title": {
+            "type": "string",
+            "description": "The title of the artifact"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "title"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "editDocument",
+      "description": "Make a targeted edit to an existing artifact by finding and replacing an exact string. Preferred over updateDocument for small changes. The old_string must match exactly.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The ID of the artifact to edit"
+          },
+          "new_string": {
+            "type": "string",
+            "description": "Replacement string"
+          },
+          "old_string": {
+            "type": "string",
+            "description": "Exact string to find. Include 3-5 surrounding lines for uniqueness."
+          },
+          "replace_all": {
+            "type": "boolean",
+            "description": "Replace all occurrences instead of just the first (default false)"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "new_string",
+          "old_string"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "getWeather",
+      "description": "Get the current weather at a location. You can provide either coordinates or a city name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name (e.g., 'San Francisco', 'New York', 'London')"
+          },
+          "latitude": {
+            "type": "number"
+          },
+          "longitude": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "requestSuggestions",
+      "description": "Request writing suggestions for an existing document artifact. Only use this when the user explicitly asks to improve or get suggestions for a document they have already created. Never use for general questions.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "documentId": {
+            "type": "string",
+            "description": "The UUID of an existing document artifact that was previously created with createDocument"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "documentId"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "updateDocument",
+      "description": "Full rewrite of an existing artifact. Only use for major changes where most content needs replacing. Prefer editDocument for targeted changes.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "default": "Improve the content",
+            "description": "The description of changes that need to be made"
+          },
+          "id": {
+            "type": "string",
+            "description": "The ID of the artifact to rewrite"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id"
+        ]
+      }
+    }
+  }
+]
