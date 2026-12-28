@@ -105,7 +105,7 @@ node harness/run.mjs live
 unset OPENROUTER_API_KEY
 ```
 
-Early-access users can instead run both routes with separate credentials. Use the full HTTPS chat completions URL from your Tier Zero setup. The harness expects an OpenAI-compatible chat interface and a USD `usage.cost` on every response, including zero for a free step. Availability of a public Tier Zero endpoint is [TODO].
+There is no public Tier Zero endpoint yet. The following command requires separate credentials and a compatible Tier Zero deployment. The harness expects an OpenAI-compatible chat interface and a USD `usage.cost` on every response, including zero for a free step.
 
 ```bash
 read -rsp 'OpenRouter key ' OPENROUTER_API_KEY
