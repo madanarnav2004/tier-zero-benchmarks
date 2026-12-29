@@ -28,4 +28,4 @@ The [harness](harness/) is [MIT licensed](LICENSE). The [data notes](benchmarks/
 
 Built in Bengaluru by [Arnav Madan](https://www.linkedin.com/in/arnavmadan1/) and [Varun Murpani](https://www.linkedin.com/in/varun-murpani/).
 
-Want this run on your own traffic? Get early access at [Tier Zero](https://tier-zero-landing.vercel.app/).
+Want this run on your own traffic? Get early access at [Tier Zero](https://thetierzero.com).

@@ -105,7 +105,7 @@ node harness/run.mjs live
 unset OPENROUTER_API_KEY
 ```
 
-Early-access users can instead run both routes with separate credentials. Use the full HTTPS chat completions URL from your Tier Zero setup. The harness expects an OpenAI-compatible chat interface and a USD `usage.cost` on every response, including zero for a free step. Availability of a public Tier Zero endpoint is [TODO].
+There is no public Tier Zero endpoint yet. The following command requires separate credentials and a compatible Tier Zero deployment. The harness expects an OpenAI-compatible chat interface and a USD `usage.cost` on every response, including zero for a free step.
 
 ```bash
 read -rsp 'OpenRouter key ' OPENROUTER_API_KEY
@@ -122,7 +122,7 @@ The runner stops making calls on a route after reported charges reach $0.40. The
 
 ## Sources and licences
 
-Tier Zero wrote the temperature question in `requests.jsonl` for this test. The licence for that wording is [TODO]. The city names and weather observations come from [Open-Meteo](https://open-meteo.com/) and [GeoNames](https://www.geonames.org/), captured on 16 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We added city labels and converted units.
+Tier Zero wrote the temperature question in `requests.jsonl` for this test. That wording is licensed under the [MIT licence](../../LICENSE). The city names and weather observations come from [Open-Meteo](https://open-meteo.com/) and [GeoNames](https://www.geonames.org/), captured on 16 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We added city labels and converted units.
 
 The prompts and tool definitions derive from the pinned Vercel template under [Apache 2.0](Apache-2.0.txt). See [NOTICE](NOTICE) for attribution and changes. The [MIT licence](../../LICENSE) covers the harness.
 
